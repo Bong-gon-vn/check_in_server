@@ -1,0 +1,110 @@
+
+# ==========================================
+# ATTENDA - GIT IGNORE
+# ==========================================
+
+# ---------- ENVIRONMENT & SECRETS ----------
+.env
+.env.*
+!.env.example
+!.env.sample
+
+secrets/
+credentials/
+*.secret
+*.token
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+
+# ---------- PYTHON ----------
+.venv/
+venv/
+env/
+ENV/
+
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ---------- NODE.JS ----------
+node_modules/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend build artifacts
+dist/
+build/
+.next/
+.vite/
+.nyc_output/
+coverage/
+.eslintcache
+
+# ---------- DATABASE & USER DATA ----------
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Database backups
+*.bak
+*.backup
+*.dump
+
+# ---------- LOGS ----------
+*.log
+*.log.*
+logs/
+
+# ---------- TEMPORARY FILES ----------
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# ---------- IDE ----------
+.idea/
+.fleet/
+
+# ---------- OS FILES ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- PROJECT LOCAL CONFIG ----------
+*.code-workspace.local

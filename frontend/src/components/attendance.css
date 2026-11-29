@@ -1,0 +1,105 @@
+.a-dialog {
+  position: fixed;
+  inset: 0;
+  height: fit-content;
+  margin: auto;
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  padding: 28px;
+  border: 1px solid #dbe7e1;
+  border-radius: 22px;
+  background: #fff;
+  color: #20342c;
+  box-shadow: 0 24px 80px rgba(12, 35, 26, .23);
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+.a-dialog::backdrop { background: rgba(21, 39, 33, .48); backdrop-filter: blur(3px); }
+.a-dialog h2 { margin: 0; color: #20342c; font: 650 clamp(20px, 3.4vw, 25px)/1.35 'Manrope', system-ui, sans-serif; overflow-wrap: anywhere; }
+.a-dialog h2 strong { font-weight: 800; color: #1c6954; }
+.a-dialog > p { color: #52665c; margin: 10px 0 0; font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+.a-dialog-icon { display: grid; place-items: center; margin-bottom: 18px; width: 46px; height: 46px; border-radius: 15px; color: #226b54; background: #e5f2eb; }
+.a-confirm-danger .a-dialog-icon { color: #9c4237; background: #faece8; }
+.a-dialog-actions { display: flex; justify-content: space-between; gap: 12px; margin-top: 24px; padding-top: 18px; border-top: 1px solid #e7eeea; }
+.a-dialog-actions button { min-width: 94px; min-height: 40px; justify-content: center; }
+.a-dialog .a-button--dark, .a-session-list .a-button--dark { background: #235f4e; color: #fff; }
+.a-dialog .a-button--dark:hover, .a-session-list .a-button--dark:hover { background: #184b3c; }
+.a-dialog button:disabled, .a-sessions button:disabled { opacity: .55; cursor: default; }
+.a-sessions { display: grid; grid-template-columns: minmax(205px, .85fr) minmax(0, 2.1fr); gap: 18px; align-items: start; }
+.a-session-list, .a-roster-panel { min-width: 0; overflow: hidden; }
+.a-sessions .a-panel-head { gap: 12px; flex-wrap: wrap; }
+.a-sessions .a-panel-head h3 { margin: 0; overflow-wrap: anywhere; }
+.a-session-list .a-panel-head { padding: 18px; }
+.a-session-items { display: grid; gap: 5px; padding: 0 10px 12px; max-height: 67vh; overflow-y: auto; }
+.a-session-item { display: flex; justify-content: space-between; align-items: center; gap: 6px; width: 100%; text-align: left; background: #fff; border: 1px solid transparent; border-radius: 11px; padding: 12px 10px; color: #455d50; }
+.a-session-item:hover { background: #f4f8f5; }
+.a-session-item.is-selected { background: #edf5f0; border-color: #cce0d3; }
+.a-session-item > svg { flex: none; }
+.a-session-item-copy { display: grid; gap: 5px; justify-items: start; min-width: 0; }
+.a-session-item-copy strong { font-size: 14px; overflow-wrap: anywhere; }
+.a-session-item-copy small { color: #536a5c; font-size: 12px; }
+.a-session-state, .a-roster-mark { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; border-radius: 20px; font-size: 11px; font-weight: 700; padding: 4px 9px; }
+.a-session-state { background: #eef0ee; color: #516056; }
+.a-session-state.open, .a-roster-mark.present { background: #dff0e7; color: #246145; }
+.a-session-state.open::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #3f875c; }
+.a-session-state.scheduled, .a-roster-mark.pending { background: #eaf0f7; color: #3e5876; }
+.a-roster-mark.late { background: #fcf0d8; color: #875a10; }
+.a-roster-mark.absent { background: #fae9e6; color: #923f37; }
+.a-roster-head > div:first-child { min-width: 0; }
+.a-roster-head p { display: flex; align-items: center; gap: 6px; color: #52665c; line-height: 1.5; }
+.a-roster-head p svg { flex: none; }
+.a-roster-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.a-roster-counts { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; padding: 0 22px 20px; }
+.a-roster-count { display: grid; gap: 5px; text-align: left; padding: 12px; background: #f6f8f7; border: 1px solid transparent; border-radius: 11px; color: #496052; }
+.a-roster-count strong { font-size: 22px; line-height: 1.2; }
+.a-roster-count span, .a-roster-panel .a-toolbar > span { color: #51665a; font-size: 12px; }
+.a-roster-count[aria-pressed="true"] { border-color: #45866a; background: #e9f3ec; }
+.a-roster-table tbody tr, .a-roster-table tbody td { cursor: default; }
+.a-roster-placeholder { padding: 48px 20px; color: #547060; text-align: center; }
+.a-roster-placeholder h3 { margin: 12px 0 5px; color: #334b3e; }
+.a-roster-placeholder p, .a-session-empty { color: #596c61; font-size: 13px; }
+.a-session-empty { padding: 12px 20px 24px; margin: 0; }
+.a-session-error { margin: 10px 20px; padding: 12px 14px; color: #8d392d; background: #fff2ed; border-radius: 9px; font-size: 13px; }
+.a-session-error button { padding: 0; border: 0; color: inherit; background: transparent; text-decoration: underline; }
+.a-session-form { margin-top: 20px; }
+.a-session-form .a-dialog-actions { margin-top: 2px; }
+.a-session-form .a-session-error { margin: 0; }
+.a-session-dates { display: grid; gap: 12px; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.a-session-dates input { width: 100%; font-variant-numeric: tabular-nums; }
+.a-form-help { font-size: 12px; line-height: 1.6; margin: 0; color: #566b5e; }
+@media (max-width: 1100px) {
+  .a-sessions { grid-template-columns: minmax(185px,.65fr) minmax(0,1.5fr); }
+  .a-roster-counts { gap: 5px; padding-inline: 14px; }
+}
+@media (max-width: 780px) {
+  .a-sessions { grid-template-columns: minmax(0,1fr); }
+  .a-session-items { max-height: 220px; }
+}
+@media (max-width: 490px) {
+  .a-session-dates { grid-template-columns: 1fr; }
+  .a-roster-counts { grid-template-columns: 1fr 1fr; }
+  .a-dialog { padding: 22px; }
+}
+
+
+/* Session policy controls and destructive data-management actions. */
+.a-session-policy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.a-session-policy-grid input { width: 100%; font-variant-numeric: tabular-nums; }
+.a-session-policy-summary { margin-top: 5px !important; font-size: 12px; color: #64786d !important; }
+.a-session-item-copy small + small { color: #779084; }
+.a-roster-actions { align-items: center; }
+.a-roster-actions .a-danger-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; }
+.a-activity-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 9px; }
+.a-activity-actions .a-danger-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; }
+.a-modal-actions { display: flex; gap: 10px; margin-top: 24px; }
+.a-modal-actions > button { flex: 1; justify-content: center; }
+.a-modal-actions .a-button { margin-top: 0; width: auto; }
+.a-danger-button--permanent { display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+.a-session-form .a-session-policy-grid { margin-top: 2px; }
+.a-session-form .a-form-help { margin-top: 0; }
+@media (max-width: 560px) {
+  .a-session-policy-grid { grid-template-columns: 1fr; }
+  .a-roster-actions, .a-activity-actions { width: 100%; }
+  .a-roster-actions > button, .a-activity-actions > button { flex: 1; }
+  .a-modal-actions { flex-direction: column-reverse; }
+}
